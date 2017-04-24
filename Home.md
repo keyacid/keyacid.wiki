@@ -14,4 +14,4 @@ Rxjl+o4Ltub8bn9KHZR9ni8idoobbBbnt1KoRsCQHX8S0TToA4KeZJFqN9d+kTNDZf3wRvd4itUGkBq1
 ```
 You can verify it using [keyacid](https://github.com/yvbbrjdr/keyacid/releases/latest).
 
-To ensure the integrity of the binaries you download, I provide my signatures of these binaries in the [download page](https://github.com/yvbbrjdr/keyacid/releases/latest).
+To ensure the integrity of the binaries you download, I provide hashes and my signatures of these binaries in the [download page](https://github.com/yvbbrjdr/keyacid/releases/latest).
