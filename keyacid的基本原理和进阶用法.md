@@ -1,4 +1,4 @@
-[上一篇文章](https://yvbbrjdr.me/2017/06/03/keyacid%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/)比较详细地介绍了[keyacid](https://github.com/keyacid/keyacid/releases/latest)和[keybeaker](https://keybeaker.yvbbrjdr.me)的基础用法，这篇文章我就来讲讲keyacid的基本原理、设计模式、还有一些进阶的用法（不仅限于两个人点对点通信）。当然也会在介绍原理的同时把基础用法再提一遍。虽然是写原理，但我尽量把它写到每个人都能看懂的级别。如果涉及到一些“高深的”看不懂的密码学知识，读的时候的可以跳过。
+[上一篇文章](https://github.com/keyacid/keyacid/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E3%80%90%E8%80%81%E5%8F%B8%E6%9C%BA%E5%BF%85%E5%A4%87%E3%80%91yvbbrjdr-%E5%A4%A7%E7%A5%9E%E7%9A%84%E4%B8%AA%E4%BA%BA%E9%A1%B9%E7%9B%AE%EF%BC%9Akeyacid-%E7%94%A8%E4%BA%8E%E5%8A%A0%E5%AF%86%E4%BA%A4%E6%B5%81%E4%BF%A1%E6%81%AF-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)比较详细地介绍了[keyacid](https://github.com/keyacid/keyacid/releases/latest)和[keybeaker](https://keybeaker.yvbbrjdr.me)的基础用法，这篇文章我就来讲讲keyacid的基本原理、设计模式、还有一些进阶的用法（不仅限于两个人点对点通信）。当然也会在介绍原理的同时把基础用法再提一遍。虽然是写原理，但我尽量把它写到每个人都能看懂的级别。如果涉及到一些“高深的”看不懂的密码学知识，读的时候的可以跳过。
 
 ---
 
