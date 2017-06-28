@@ -43,4 +43,4 @@ Local Profiles是你自己。点击Local Profiles下面的Add会进入一个新�
 <img src="https://yvbbrjdr.me/wp-content/uploads/2017/06/Simulator-Screen-Shot-Jun-28-2017-20.43.43-.png" width="400" height="711"/>
 <img src="https://yvbbrjdr.me/wp-content/uploads/2017/06/Simulator-Screen-Shot-Jun-28-2017-20.43.45-.png" width="400" height="711"/>
 
-以上只是keyacid最基本的用法，除此之外，keyacid还支持匿名发送，数字签名等功能，电脑版的keyacid还支持对文件进行操作。keyacid也不仅可以用于安全通信，还可以保护文件不被网盘审查等。更多的用法，请见[更高级的教程](https://yvbbrjdr.me/2017/06/16/keyacid%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86%E5%92%8C%E8%BF%9B%E9%98%B6%E7%94%A8%E6%B3%95/)。
+以上只是keyacid最基本的用法，除此之外，keyacid还支持匿名发送，数字签名等功能，电脑版的keyacid还支持对文件进行操作。keyacid也不仅可以用于安全通信，还可以保护文件不被网盘审查等。更多的用法，请见[更高级的教程](https://github.com/keyacid/keyacid/wiki/keyacid%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86%E5%92%8C%E8%BF%9B%E9%98%B6%E7%94%A8%E6%B3%95)。
